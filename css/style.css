@@ -62,8 +62,8 @@ html[data-theme="light"] {
   --shadow-md: 0 10px 28px rgba(20,22,43,.08);
   --shadow-accent: 0 10px 24px rgba(var(--accent-rgb), .25);
   --grid-line: rgba(20,22,43,.035);
-  --readout-bg: #14162B;
-  --readout-text: #F4F5FB;
+  --readout-bg: #F4F5FB;
+  --readout-text: #14162B;
 }
 
 html[data-theme="dark"] {
